@@ -22,19 +22,19 @@ For the latest news, please visit the <a href="https://sites.google.com/view/ssu
 
 ### International
 
-1. **Same Judgment, Different Scores: Numerical Scoring Topology in LLM-as-a-Judge Evaluation** <br> <strong><u>Doyun Kim</u></strong>, Chanwoo Kim, Jiwoo Kum, Minsoo Song, Chanjun Park&dagger; <br> *EACL 2027, Findings*
-2. **Structurally Different, Functionally Persistent: Capability Regions Under Model Optimization** <br> Jiwoo Kum, Chanwoo Kim, <strong><u>Doyun Kim</u></strong>, Seonghyeon Cho, Sihyeon Lee, Chanjun Park&dagger; <br> *EACL 2027, Findings*
-3. **Rubric Semantics or Numerical Priors? Auditing Scale-Direction Bias in LLM Judges** <br> Chanwoo Kim, <strong><u>Doyun Kim</u></strong>, Minsoo Song, Sihyeon Lee, Chanjun Park&dagger; <br> *EACL 2027, Findings*
-4. **EvoSkill Injection: Red-Teaming Autonomous Skill Generation and Evolution in Self-Evolving Agents** <br> <strong><u>Doyun Kim</u></strong>, Chanwoo Kim, Sugyeong Eo, Yeo Chan Yoon&dagger;, Chanjun Park&dagger; <br> *EMNLP 2026, Oral*
+1. **<a href="https://arxiv.org/abs/2611.26077">Same Judgment, Different Scores: Numerical Scoring Topology in LLM-as-a-Judge Evaluation</a>** <br> <strong><u>Doyun Kim</u></strong>, Chanwoo Kim, Jiwoo Kum, Minsoo Song, Chanjun Park&dagger; <br> *EACL 2027, Findings*
+2. **<a href="https://arxiv.org/abs/2611.27445">Structurally Different, Functionally Persistent: Capability Regions Under Model Optimization</a>** <br> Jiwoo Kum, Chanwoo Kim, <strong><u>Doyun Kim</u></strong>, Seonghyeon Cho, Sihyeon Lee, Chanjun Park&dagger; <br> *EACL 2027, Findings*
+3. **<a href="https://arxiv.org/abs/2611.25588">Rubric Semantics or Numerical Priors? Auditing Scale-Direction Bias in LLM Judges</a>** <br> Chanwoo Kim, <strong><u>Doyun Kim</u></strong>, Minsoo Song, Sihyeon Lee, Chanjun Park&dagger; <br> *EACL 2027, Findings*
+4. **<a href="https://aclanthology.org/2026.emnlp-main.353/">EvoSkill Injection: Red-Teaming Autonomous Skill Generation and Evolution in Self-Evolving Agents</a>** <br> <strong><u>Doyun Kim</u></strong>, Chanwoo Kim, Sugyeong Eo, Yeo Chan Yoon&dagger;, Chanjun Park&dagger; <br> *EMNLP 2026, Oral*
 
 ### Domestic
 
-1. **대규모 언어 모델 기반 에이전트의 안전성 기술 동향** <br> <strong><u>Doyun Kim</u></strong>, Chanwoo Kim, Sihyeon Lee, Jiyun Jang, Chanjun Park&dagger; <br> *정보과학회지 (Communications of the Korean Institute of Information Scientists and Engineers), Vol. 44, No. 11, 2026*
-3. **KoEvoSkillBench: 자기진화형 에이전트의 스킬 주입 보안을 위한 한국어 벤치마크** <br> <strong><u>Doyun Kim</u></strong>, Chanwoo Kim, Seonghyeon Cho, Jiwoo Kum, Eunseo Song, Jihoon Song, Chanjun Park&dagger; <br> *HCLT 2026* &mdash; **Best Paper Award**
-4. **한국어 LLM Judge는 의미를 보존하는가? 척도와 응답 순서에 대한 표현 불변성 분석** <br> Chanwoo Kim, <strong><u>Doyun Kim</u></strong>, Minsoo Song, Sihyeon Lee, Jihoon Song, Chanjun Park&dagger; <br> *HCLT 2026*
-5. **다중 에이전트 토론을 활용한 언어모델의 한국어 추론 오류 진단** <br> Jiwoo Kum, Minsoo Song, Chanwoo Kim, Sihyeon Lee, <strong><u>Doyun Kim</u></strong>, Chanjun Park&dagger; <br> *HCLT 2026*
-6. **지식 충돌 상황에서 대화 맥락이 대규모 언어 모델의 입장 선택과 설명에 미치는 영향** <br> Jihoon Song, Chanwoo Kim, <strong><u>Doyun Kim</u></strong>, Jiyun Jang, Chaerin Nam, Chanjun Park&dagger; <br> *HCLT 2026*
-7. **K-Press: 한국어 벤치마크 능력 프로파일링을 위한 문항 기반 능력 축 유도** <br> Jiyun Jang, Seonghyeon Cho, <strong><u>Doyun Kim</u></strong>, Jihoon Song, Kyojun Choo, Jiwoo Kum, Chanjun Park&dagger; <br> *HCLT 2026*
+1. **<a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE13044820">대규모 언어 모델 기반 에이전트의 안전성 기술 동향</a>** <br> <strong><u>Doyun Kim</u></strong>, Chanwoo Kim, Sihyeon Lee, Jiyun Jang, Chanjun Park&dagger; <br> *정보과학회지 (Communications of the Korean Institute of Information Scientists and Engineers), Vol. 44, No. 11, 2026*
+3. **<a href="https://koreascience.kr/article/CFKO202630050450837.page">KoEvoSkillBench: 자기진화형 에이전트의 스킬 주입 보안을 위한 한국어 벤치마크</a>** <br> <strong><u>Doyun Kim</u></strong>, Chanwoo Kim, Seonghyeon Cho, Jiwoo Kum, Eunseo Song, Jihoon Song, Chanjun Park&dagger; <br> *HCLT 2026* &mdash; **Best Paper Award**
+4. **<a href="https://koreascience.kr/article/CFKO202630136038744.page">한국어 LLM Judge는 의미를 보존하는가? 척도와 응답 순서에 대한 표현 불변성 분석</a>** <br> Chanwoo Kim, <strong><u>Doyun Kim</u></strong>, Minsoo Song, Sihyeon Lee, Jihoon Song, Chanjun Park&dagger; <br> *HCLT 2026*
+5. **<a href="https://koreascience.kr/article/CFKO202630050450570.page">다중 에이전트 토론을 활용한 언어모델의 한국어 추론 오류 진단</a>** <br> Jiwoo Kum, Minsoo Song, Chanwoo Kim, Sihyeon Lee, <strong><u>Doyun Kim</u></strong>, Chanjun Park&dagger; <br> *HCLT 2026*
+6. **<a href="https://koreascience.kr/article/CFKO202630139637166.page">지식 충돌 상황에서 대화 맥락이 대규모 언어 모델의 입장 선택과 설명에 미치는 영향</a>** <br> Jihoon Song, Chanwoo Kim, <strong><u>Doyun Kim</u></strong>, Jiyun Jang, Chaerin Nam, Chanjun Park&dagger; <br> *HCLT 2026*
+7. **<a href="https://koreascience.kr/article/CFKO202630036036013.image">K-Press: 한국어 벤치마크 능력 프로파일링을 위한 문항 기반 능력 축 유도</a>** <br> Jiyun Jang, Seonghyeon Cho, <strong><u>Doyun Kim</u></strong>, Jihoon Song, Kyojun Choo, Jiwoo Kum, Chanjun Park&dagger; <br> *HCLT 2026*
 8. **소프트웨어 취약점 탐지 성능 향상을 위한 LLM 기반 코드 가젯 생성 및 정제** <br> <strong><u>Doyun Kim</u></strong>, Chanjun Park&dagger; <br> *KSC 2025*
 
 ## Awards
