@@ -23,10 +23,11 @@ For the latest news, please visit the <a href="https://sites.google.com/view/ssu
 ### International
 
 1. **Parametric Studio: Interactive Parameter-Space Exploration for Understanding Large Language Models** <br> <strong><u>Doyun Kim</u></strong>, Seonghyeon Cho, Dongjun Kim, Giyoon Jang, Sihyeon Lee, Chanwoo Kim, Jiwoo Kum, Chanjun Park&dagger; <br> *EACL 2027, Demo*
-2. **<a href="https://arxiv.org/abs/2611.26077">Same Judgment, Different Scores: Numerical Scoring Topology in LLM-as-a-Judge Evaluation</a>** <br> <strong><u>Doyun Kim</u></strong>, Chanwoo Kim, Jiwoo Kum, Minsoo Song, Chanjun Park&dagger; <br> *EACL 2027, Findings*
-3. **<a href="https://arxiv.org/abs/2611.27445">Structurally Different, Functionally Persistent: Capability Regions Under Model Optimization</a>** <br> Jiwoo Kum, Chanwoo Kim, <strong><u>Doyun Kim</u></strong>, Seonghyeon Cho, Sihyeon Lee, Chanjun Park&dagger; <br> *EACL 2027, Findings*
-4. **<a href="https://arxiv.org/abs/2611.25588">Rubric Semantics or Numerical Priors? Auditing Scale-Direction Bias in LLM Judges</a>** <br> Chanwoo Kim, <strong><u>Doyun Kim</u></strong>, Minsoo Song, Sihyeon Lee, Chanjun Park&dagger; <br> *EACL 2027, Findings*
-5. **<a href="https://aclanthology.org/2026.emnlp-main.353/">EvoSkill Injection: Red-Teaming Autonomous Skill Generation and Evolution in Self-Evolving Agents</a>** <br> <strong><u>Doyun Kim</u></strong>, Chanwoo Kim, Sugyeong Eo, Yeo Chan Yoon&dagger;, Chanjun Park&dagger; <br> *EMNLP 2026, Oral*
+2. **BenchPress: Evaluation Planning with Cognitive-Ability Tags Aligned to LLM Benchmark Score Patterns** <br> Giyoon Jang, Seonghyeon Cho, <strong><u>Doyun Kim</u></strong>, Minsoo Song, Kyojun Choo, Jihun Song, Chailin Nam, Chanjun Park&dagger; <br> *EACL 2027, Demo*
+3. **<a href="https://arxiv.org/abs/2611.26077">Same Judgment, Different Scores: Numerical Scoring Topology in LLM-as-a-Judge Evaluation</a>** <br> <strong><u>Doyun Kim</u></strong>, Chanwoo Kim, Jiwoo Kum, Minsoo Song, Chanjun Park&dagger; <br> *EACL 2027, Findings*
+4. **<a href="https://arxiv.org/abs/2611.27445">Structurally Different, Functionally Persistent: Capability Regions Under Model Optimization</a>** <br> Jiwoo Kum, Chanwoo Kim, <strong><u>Doyun Kim</u></strong>, Seonghyeon Cho, Sihyeon Lee, Chanjun Park&dagger; <br> *EACL 2027, Findings*
+5. **<a href="https://arxiv.org/abs/2611.25588">Rubric Semantics or Numerical Priors? Auditing Scale-Direction Bias in LLM Judges</a>** <br> Chanwoo Kim, <strong><u>Doyun Kim</u></strong>, Minsoo Song, Sihyeon Lee, Chanjun Park&dagger; <br> *EACL 2027, Findings*
+6. **<a href="https://aclanthology.org/2026.emnlp-main.353/">EvoSkill Injection: Red-Teaming Autonomous Skill Generation and Evolution in Self-Evolving Agents</a>** <br> <strong><u>Doyun Kim</u></strong>, Chanwoo Kim, Sugyeong Eo, Yeo Chan Yoon&dagger;, Chanjun Park&dagger; <br> *EMNLP 2026, Oral*
 
 ### Domestic
 
