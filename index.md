@@ -37,7 +37,7 @@ For the latest news, please visit the <a href="https://sites.google.com/view/ssu
 5. **<a href="https://koreascience.kr/article/CFKO202630050450570.page">다중 에이전트 토론을 활용한 언어모델의 한국어 추론 오류 진단</a>** <br> Jiwoo Kum, Minsoo Song, Chanwoo Kim, Sihyeon Lee, <strong><u>Doyun Kim</u></strong>, Chanjun Park&dagger; <br> *HCLT 2026*
 6. **<a href="https://koreascience.kr/article/CFKO202630139637166.page">지식 충돌 상황에서 대화 맥락이 대규모 언어 모델의 입장 선택과 설명에 미치는 영향</a>** <br> Jihoon Song, Chanwoo Kim, <strong><u>Doyun Kim</u></strong>, Jiyun Jang, Chaerin Nam, Chanjun Park&dagger; <br> *HCLT 2026*
 7. **<a href="https://koreascience.kr/article/CFKO202630036036013.image">K-Press: 한국어 벤치마크 능력 프로파일링을 위한 문항 기반 능력 축 유도</a>** <br> Jiyun Jang, Seonghyeon Cho, <strong><u>Doyun Kim</u></strong>, Jihoon Song, Kyojun Choo, Jiwoo Kum, Chanjun Park&dagger; <br> *HCLT 2026*
-8. **소프트웨어 취약점 탐지 성능 향상을 위한 LLM 기반 코드 가젯 생성 및 정제** <br> <strong><u>Doyun Kim</u></strong>, Chanjun Park&dagger; <br> *KSC 2025*
+8. **<a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12577727">소프트웨어 취약점 탐지 성능 향상을 위한 LLM 기반 코드 가젯 생성 및 정제</a>** <br> <strong><u>Doyun Kim</u></strong>, Chanjun Park&dagger; <br> *KSC 2025*
 
 ## Awards
 1. **KoEvoSkillBench: 자기진화형 에이전트의 스킬 주입 보안을 위한 한국어 벤치마크** <br> <strong><u>Doyun Kim</u></strong> <br> *Best Paper Award, HCLT 2026*
